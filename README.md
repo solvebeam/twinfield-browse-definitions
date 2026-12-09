@@ -22,7 +22,7 @@ The files are read from one company on 9 November 2026 with `<read><type>browse<
 - A column with `<visible>false</visible>` is meant as criterion only. Asking for it as column can give a server error (e.g. `fin.trs.head.yearperiod` in 030_3).
 - The definitions use the operators `none`, `equal`, `between` and `like` (not documented, in 130 and 230). `notbetween` also works.
 
-The [Twinfield documentation](https://developers.twinfield.com/documentation/api/request-data/browse-data/) is leading. The [BrowseCodeDetails](https://developers.twinfield.com/documentation/assets/files/BrowseCodeDetails-c5a8066a60f8c2e2c0cb3cf6716641ce.pdf) overview of Twinfield (also in [`manuals/`](../manuals/BrowseCodeDetails.pdf), and as a table on the [Browse codes](https://php.twinfield.solvebeam.com/guides/browse-codes/) page) shows the most used fields per browse code.
+The [Twinfield documentation](https://developers.twinfield.com/documentation/api/request-data/browse-data/) is leading. The [BrowseCodeDetails](https://developers.twinfield.com/documentation/assets/files/BrowseCodeDetails-c5a8066a60f8c2e2c0cb3cf6716641ce.pdf) overview of Twinfield (also in [twinfield-manuals](https://github.com/solvebeam/twinfield-manuals/blob/main/BrowseCodeDetails.pdf), and as a table on the [Browse codes](https://php.twinfield.solvebeam.com/guides/browse-codes/) page) shows the most used fields per browse code.
 
 ## Browse codes
 
@@ -71,9 +71,29 @@ The [Twinfield documentation](https://developers.twinfield.com/documentation/api
 
 ## Updating
 
+The files are saved with the PHP SDK, from a checkout of [twinfield-php](https://github.com/solvebeam/twinfield-php) next to this repository:
+
 ```sh
-composer twinfield:browse-definitions                     # default company
-composer twinfield:browse-definitions -- --company=1000   # another company
+composer twinfield:browse-definitions -- --output=../twinfield-browse-definitions                  # default company
+composer twinfield:browse-definitions -- --output=../twinfield-browse-definitions --company=1000   # another company
 ```
 
-The requests only read. The script logs each browse code (`saved`, `unchanged` or `failed`) and waits when Twinfield's rate limit is reached. Review the changes with `git diff browse-definitions` before committing: check that no company data is left. `tests/Unit/BrowseData/BrowseDefinitionFilesTest.php` reads every file with the SDK, and fails when a browse code has no file.
+The requests only read. The script logs each browse code (`saved`, `unchanged` or `failed`) and waits when Twinfield's rate limit is reached. Review the changes with `git diff` before committing: check that no company data is left. `tests/Unit/BrowseData/BrowseDefinitionFilesTest.php` in twinfield-php reads every file with the SDK, and fails when a browse code has no file.
+
+## Installation
+
+```sh
+composer require --dev solvebeam/twinfield-browse-definitions
+npm install --save-dev @solvebeam/twinfield-browse-definitions
+```
+
+The files are in `vendor/solvebeam/twinfield-browse-definitions/` and `node_modules/@solvebeam/twinfield-browse-definitions/`. Pin a version or commit: the files change when Twinfield changes them.
+
+## Used by
+
+- [twinfield-php](https://github.com/solvebeam/twinfield-php), the PHP SDK for the Twinfield API
+- [twinfield-js](https://github.com/solvebeam/twinfield-js), the JavaScript SDK for the Twinfield API
+
+## License
+
+The [MIT License](LICENSE) covers the files written by SolveBeam (README, workflows, package files). The browse definitions remain the property of Wolters Kluwer and are included for reference only.

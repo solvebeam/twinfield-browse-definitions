@@ -1,0 +1,30 @@
+{
+  "name": "solvebeam/twinfield-browse-definitions",
+  "description": "The Twinfield browse definitions and browse fields (XML)",
+  "type": "library",
+  "homepage": "https://github.com/solvebeam/twinfield-browse-definitions",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Remco Tolsma",
+      "email": "remco@solvebeam.com"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/solvebeam/twinfield-browse-definitions/issues",
+    "source": "https://github.com/solvebeam/twinfield-browse-definitions"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/solvebeam"
+    }
+  ],
+  "keywords": [
+    "twinfield",
+    "api",
+    "accounting",
+    "browse",
+    "xml"
+  ]
+}

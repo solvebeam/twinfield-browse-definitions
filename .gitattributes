@@ -1,0 +1,4 @@
+# Keep the Composer package to the definitions, README, LICENSE and composer.json.
+/.github        export-ignore
+/.gitattributes export-ignore
+/package.json   export-ignore
