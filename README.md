@@ -1,5 +1,12 @@
 # Twinfield browse definitions
 
+[![Latest version on npm](https://img.shields.io/npm/v/@solvebeam/twinfield-browse-definitions)](https://www.npmjs.com/package/@solvebeam/twinfield-browse-definitions)
+[![Latest version on Packagist](https://img.shields.io/packagist/v/solvebeam/twinfield-browse-definitions)](https://packagist.org/packages/solvebeam/twinfield-browse-definitions)
+[![CI](https://img.shields.io/github/actions/workflow/status/solvebeam/twinfield-browse-definitions/ci.yml?branch=main&label=ci)](https://github.com/solvebeam/twinfield-browse-definitions/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/solvebeam/twinfield-browse-definitions)](LICENSE)
+
+**npm:** [@solvebeam/twinfield-browse-definitions](https://www.npmjs.com/package/@solvebeam/twinfield-browse-definitions) · **Packagist:** [solvebeam/twinfield-browse-definitions](https://packagist.org/packages/solvebeam/twinfield-browse-definitions) · **Changelog:** [CHANGELOG.md](CHANGELOG.md)
+
 The browse definition of every browse code, and the list of browse fields, as Twinfield returns them. Use them to design a browse query without asking Twinfield first: which fields a browse code has, which of them can be a selection criterion (`ask`), with which operator, and which values a field with a fixed list accepts (`browsefields.xml`).
 
 ```php
