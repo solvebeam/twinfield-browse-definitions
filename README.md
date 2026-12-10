@@ -87,7 +87,24 @@ composer require --dev solvebeam/twinfield-browse-definitions
 npm install --save-dev @solvebeam/twinfield-browse-definitions
 ```
 
-The files are in `vendor/solvebeam/twinfield-browse-definitions/` and `node_modules/@solvebeam/twinfield-browse-definitions/`. Pin a version or commit: the files change when Twinfield changes them.
+The files are in `vendor/solvebeam/twinfield-browse-definitions/` and `node_modules/@solvebeam/twinfield-browse-definitions/`.
+
+## Versions
+
+The files change when Twinfield changes them. The SDKs depend on a version range, so a release must not break their tests unexpectedly:
+
+- **Major:** a definition or a browse field is changed or removed.
+- **Minor:** browse codes or browse fields are added.
+- **Patch:** no file changes, such as the README.
+
+`php bin/check.php` checks that every file is well-formed XML; the CI runs it.
+
+## Release
+
+1. Set the version in `package.json` and add it to `CHANGELOG.md`.
+2. Publish a GitHub release with the tag `v` + that version, for example `v1.1.0`.
+3. Packagist reads the tag. The publish workflow stages the version on npm, with provenance; approve it on npmjs.com or with `npm stage approve <stage-id>`.
+4. Update the package in twinfield-php and twinfield-js.
 
 ## Used by
 

@@ -24,7 +24,8 @@
     "url": "https://github.com/sponsors/solvebeam"
   },
   "files": [
-    "*.xml"
+    "*.xml",
+    "CHANGELOG.md"
   ],
   "publishConfig": {
     "access": "public"
