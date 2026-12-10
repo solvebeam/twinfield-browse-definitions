@@ -1,7 +1,7 @@
 {
   "name": "@solvebeam/twinfield-browse-definitions",
   "version": "1.0.0",
-  "description": "The Twinfield browse definitions and browse fields (XML)",
+  "description": "The Twinfield browse definitions and browse fields (XML).",
   "keywords": [
     "twinfield",
     "api",

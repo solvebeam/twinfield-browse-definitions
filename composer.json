@@ -1,6 +1,6 @@
 {
   "name": "solvebeam/twinfield-browse-definitions",
-  "description": "The Twinfield browse definitions and browse fields (XML)",
+  "description": "The Twinfield browse definitions and browse fields (XML).",
   "type": "library",
   "homepage": "https://github.com/solvebeam/twinfield-browse-definitions",
   "license": "MIT",
